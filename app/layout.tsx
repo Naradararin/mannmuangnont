@@ -47,7 +47,10 @@ export const metadata: Metadata = {
   description:
     'ร้านผ้าม่าน นนทบุรี ติดตั้งวอลเปเปอร์และกระเบื้องครบวงจร โดยช่างประจำพื้นที่บางใหญ่ สำรวจหน้างานฟรี ใบเสนอราคาใน 24 ชม.',
   alternates: { canonical: '/' },
-  verification: { google: 'mhiVsMvthEr_B9InOD5ILXGACRxv8wG7RvgSBbkArOo' },
+  verification: {
+    // Two Search Console owners: the original token + theunitedreture@gmail.com
+    google: ['mhiVsMvthEr_B9InOD5ILXGACRxv8wG7RvgSBbkArOo', 'YY2-8pTd8erOUHuQ0noM3BRIGTipTBG9wQcaRrgjG5U'],
+  },
   openGraph: {
     type: 'website',
     locale: 'th_TH',

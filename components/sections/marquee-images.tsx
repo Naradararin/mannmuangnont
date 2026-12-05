@@ -56,7 +56,7 @@ const IMAGES = [
   },
   {
     // Clean, no-watermark version (was 494070972…_n.jpg, which had a watermark).
-    src: '/images/hero/ddasdaavdftf.jpg',
+    src: '/images/hero/atmoz-palacio-curtain-condo.jpg',
     alt: 'Atmoz Palacio Apr 2025',
   },
 ]

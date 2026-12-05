@@ -6,6 +6,7 @@ import { Phone } from 'lucide-react'
 import { SiLine } from 'react-icons/si'
 import { FadeIn, FadeInItem } from '@/components/motion/fade-in'
 import { useLang } from '@/lib/lang'
+import { trackContactClick } from '@/lib/analytics'
 import { TILES_FAQ as FAQ } from '@/components/sections/tiles-faq'
 
 // ---------------------------------------------------------------------------
@@ -220,6 +221,7 @@ export function TilesContent() {
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <a
                 href="https://line.me/ti/p/Hz-QrG-Dyo"
+                onClick={() => trackContactClick('line', 'tiles-page')}
                 className="flex items-center gap-2 rounded-full px-6 py-3 font-dm-sans text-sm"
                 style={{ backgroundColor: '#06C755', color: '#fff' }}
               >
@@ -227,6 +229,7 @@ export function TilesContent() {
               </a>
               <a
                 href="tel:0922294692"
+                onClick={() => trackContactClick('call', 'tiles-page')}
                 className="flex items-center gap-2 rounded-full border border-canvas/30 px-6 py-3 font-dm-sans text-sm text-canvas"
               >
                 <Phone size={16} /> 092-229-4692
