@@ -6,6 +6,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { Phone, X } from 'lucide-react'
 import { SiLine, SiFacebook } from 'react-icons/si'
 import { useLang } from '@/lib/lang'
+import { trackContactClick, channelFromHref } from '@/lib/analytics'
 
 type IconProps = { size?: number; className?: string }
 type IconComponent = ComponentType<IconProps>
@@ -93,6 +94,7 @@ export function ContactFab() {
               href={item.href}
               target={item.external ? '_blank' : undefined}
               rel={item.external ? 'noopener noreferrer' : undefined}
+              onClick={() => trackContactClick(channelFromHref(item.href), 'contact-fab')}
               initial={{ opacity: 0, y: 10, scale: 0.88 }}
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: 6, scale: 0.9 }}
