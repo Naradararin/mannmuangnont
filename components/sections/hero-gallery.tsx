@@ -108,7 +108,7 @@ function GalleryCard({
       onHoverStart={() => setHovered(true)}
       onHoverEnd={() => setHovered(false)}
     >
-      <a href="#portfolio" className="block" tabIndex={-1} draggable={false}>
+      <a href={card.href ?? '#portfolio'} className="block" tabIndex={-1} draggable={false}>
         {/* Image wrapper — clips the scale-in zoom */}
         <div
           className="img-skeleton relative overflow-hidden rounded-2xl"
@@ -448,11 +448,15 @@ export function HeroGallery() {
               overlay above: AnimatePresence + key={lang} never resolves its
               exit/enter transition on this stack, so it's removed here too. */}
           <div>
-            <p className="font-dm-sans text-[10px] uppercase tracking-[0.22em] text-sage">
-              {copy.eyebrow}
-            </p>
-            <h1 className="font-sov-wong mt-3 text-[52px] leading-[1.05] text-ink xl:text-[62px]">
-              {copy.brand}
+            {/* SEO: the H1 carries the keyword ("ร้านผ้าม่านนนทบุรี") + brand.
+                Visual is unchanged — the eyebrow is just a styled span inside the H1. */}
+            <h1>
+              <span className="block font-dm-sans text-[10px] uppercase tracking-[0.22em] text-sage">
+                {copy.eyebrow}
+              </span>
+              <span className="font-sov-wong mt-3 block text-[52px] leading-[1.05] text-ink xl:text-[62px]">
+                {copy.brand}
+              </span>
             </h1>
             <p className="mt-3 font-sarabun text-[15px] font-light leading-[1.65] text-ink/60">
               {copy.tagline}

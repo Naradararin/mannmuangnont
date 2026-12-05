@@ -581,7 +581,7 @@ const PORTFOLIO_RAW: PortfolioSeed[] = [
     featuredOrder: 2,
     imageUrls: [
       // Clean, no-watermark cover (was 494070972…_n.jpg, which had a watermark).
-      '/images/hero/ddasdaavdftf.jpg',
+      '/images/hero/atmoz-palacio-curtain-condo.jpg',
       '/images/portfolio/atmoz-palacio-ladprao-wanghin-high-end-30-04-25/494050676_1122019789938459_895704875691398311_n.jpg',
       '/images/portfolio/atmoz-palacio-ladprao-wanghin-high-end-30-04-25/494098114_1122019686605136_7230707499213618536_n.jpg',
       '/images/portfolio/atmoz-palacio-ladprao-wanghin-high-end-30-04-25/494197858_1122019723271799_2067413315173681888_n.jpg',
